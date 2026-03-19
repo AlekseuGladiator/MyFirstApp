@@ -3,4 +3,11 @@
     <string name="app_name">gordeev</string>
     <string name="main_text">Мое первое приложение</string>
     <string name="student_info">Студент: Гордеев Группа: 3.2ИСиП2</string>
+    <string name="menu_description">Меню</string>
+    <string name="avatar_description">Аватар автора</string>
+
+    <string name="like_description">Нравится</string>
+    <string name="share_description">Поделиться</string>
+    <string name="views_description">Просмотры</string>
+
 </resources>
