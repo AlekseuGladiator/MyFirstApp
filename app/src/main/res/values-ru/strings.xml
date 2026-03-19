@@ -3,4 +3,23 @@
     <string name="app_name">gordeev</string>
     <string name="main_text">Мое первое приложение</string>
     <string name="student_info">Студент: Гордеев Группа: 3.2ИСиП2</string>
+    <string name="menu_description">Меню</string>
+    <string name="avatar_description">Аватар автора</string>
+
+    <string name="like_description">Нравится</string>
+    <string name="share_description">Поделиться</string>
+    <string name="views_description">Просмотры</string>
+    <string name="edit_post">Редактировать</string>
+    <string name="remove_post">Удалить</string>
+
+    3. Добавьте новые строки в `strings.xml`:
+
+    ```xml
+    <string name="post_hint">Что у вас нового?</string>
+    <string name="save_post">Опубликовать</string>
+    <string name="cancel_edit_hint">Редактирование...</string>
+    <string name="cancel_edit">Отменить</string>
+
+
+
 </resources>
