@@ -25,7 +25,9 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 999,
             shares = 25,
-            views = 5700
+            views = 5700,
+                    video = null
+
         ),
         Post(
             id = 2,
@@ -36,7 +38,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 342,
             shares = 89,
-            views = 2300
+            views = 2300,
+                    video = null
         ),
         Post(
             id = 3,
@@ -47,7 +50,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = true,
             likes = 1250,
             shares = 420,
-            views = 8900
+            views = 8900,
+                    video = null
         ),
         Post(
             id = 4,
@@ -59,7 +63,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 5678,
             shares = 1234,
-            views = 45000
+            views = 45000,
+                    video = "https://rutube.ru/video/a872dd1fcd75872ad2053bece4c5c5a7/"
         ),
         Post(
             id = 2,
@@ -70,7 +75,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 342,
             shares = 89,
-            views = 2300
+            views = 2300,
+                    video = "https://rutube.ru/video/8823cdafa21c1c6f3fd29c1f1d992a48/"
         ),
         Post(
             id = 3,
@@ -81,18 +87,21 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = true,
             likes = 1250,
             shares = 420,
-            views = 8900
+            views = 8900,
+                    video = "https://rutube.ru/video/49b840169d9ce9bab170bb51c65d8fa6/"
         ),
         Post(
             id = 4,
-            author = "Google I/O",
+            author = "Космос: новые горизонты для человечества",
             authorId = 5,
-            content = "Анонсированы новые возможности для разработчиков: Compose UI, Wear OS 5, Android 15 Beta",
+            content = "Введение\n" +
+                    "Космос всегда манил человечество своей загадочностью и бескрайними просторами. Сегодня мы стоим на пороге новой эры: технологии развиваются стремительными темпами, и освоение космоса становится всё более реальным.",
             published = "20 мая в 20:00",
             likedByMe = false,
-            likes = 5678,
-            shares = 1234,
-            views = 45000
+            likes = 56738,
+            shares = 12324,
+            views = 4000,
+                    video = null
         ),
         Post(
             id = 3,
@@ -103,7 +112,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = true,
             likes = 1250,
             shares = 420,
-            views = 8900
+            views = 8900,
+                    video = "https://rutube.ru/video/49b840169d9ce9bab170bb51c65d8fa6/"
         ),
         Post(
             id = 4,
@@ -114,7 +124,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 5678,
             shares = 1234,
-            views = 45000
+            views = 45000,
+                    video = null
         ),
 
         Post(
@@ -126,7 +137,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 342,
             shares = 89,
-            views = 2300
+            views = 2300,
+                    video = null
         ),
 
         Post(
@@ -140,9 +152,10 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 342,
             shares = 89,
-            views = 2300
+            views = 2300,
+                    video = null
 
-        ),
+        )
         )
 
 
@@ -186,7 +199,7 @@ class PostRepositoryInMemoryImpl : PostRepository {
         _data.value = posts
     }
 
-    override fun save(post: Post) {
+    override fun save(post: Post): Post {
         if (post.id == 0L) {
             // Создание нового поста
             val newPost = post.copy(
@@ -212,6 +225,7 @@ class PostRepositoryInMemoryImpl : PostRepository {
             }
         }
         _data.value = posts
+        return TODO("Provide the return value")
     }
 
     override fun removeById(id: Long) {
